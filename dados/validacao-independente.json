@@ -1,0 +1,81 @@
+{
+  "metodo": "SciPy solve_ivp, equacoes diretas e entradas amostradas iguais as do Simulink",
+  "rtol": 3e-10,
+  "atol": 1e-12,
+  "max_step_s": 0.0025,
+  "ensaios": [
+    {
+      "caso": "regulacao",
+      "controlador": "PID",
+      "max_diferenca_z_m": 1.1746198458340018e-09,
+      "max_diferenca_vel_m_s": 7.450587119288433e-09,
+      "instante_max_s": 8.455
+    },
+    {
+      "caso": "regulacao",
+      "controlador": "RL",
+      "max_diferenca_z_m": 2.4892262140419064e-09,
+      "max_diferenca_vel_m_s": 1.3149657691446503e-08,
+      "instante_max_s": 6.6
+    },
+    {
+      "caso": "seno",
+      "controlador": "PID",
+      "max_diferenca_z_m": 1.0525842436548416e-07,
+      "max_diferenca_vel_m_s": 1.255275345517573e-07,
+      "instante_max_s": 40.0
+    },
+    {
+      "caso": "seno",
+      "controlador": "RL",
+      "max_diferenca_z_m": 1.3585524816228656e-07,
+      "max_diferenca_vel_m_s": 8.06731366179321e-07,
+      "instante_max_s": 4.705
+    },
+    {
+      "caso": "perturbacao",
+      "controlador": "PID",
+      "max_diferenca_z_m": 2.0405468501016877e-06,
+      "max_diferenca_vel_m_s": 2.537732568673977e-05,
+      "instante_max_s": 26.005
+    },
+    {
+      "caso": "perturbacao",
+      "controlador": "RL",
+      "max_diferenca_z_m": 2.7292125659439392e-06,
+      "max_diferenca_vel_m_s": 2.3165412173850077e-05,
+      "instante_max_s": 26.07
+    },
+    {
+      "caso": "rob_0.8_1.2",
+      "controlador": "PID",
+      "max_diferenca_z_m": 1.0873891138074576e-05,
+      "max_diferenca_vel_m_s": 0.0001084258679580237,
+      "instante_max_s": 0.005
+    },
+    {
+      "caso": "rob_0.8_1.2",
+      "controlador": "RL",
+      "max_diferenca_z_m": 1.0876620649913349e-05,
+      "max_diferenca_vel_m_s": 0.00010722808210748835,
+      "instante_max_s": 0.005
+    },
+    {
+      "caso": "rob_1.2_0.8",
+      "controlador": "PID",
+      "max_diferenca_z_m": 9.714482430034366e-06,
+      "max_diferenca_vel_m_s": 0.0002507171211488246,
+      "instante_max_s": 0.03
+    },
+    {
+      "caso": "rob_1.2_0.8",
+      "controlador": "RL",
+      "max_diferenca_z_m": 7.580860318101568e-06,
+      "max_diferenca_vel_m_s": 0.00020949250609904324,
+      "instante_max_s": 0.02
+    }
+  ],
+  "maior_diferenca_z_m": 1.0876620649913349e-05,
+  "limiar_conferencia_m": 5e-05,
+  "aprovado": true
+}

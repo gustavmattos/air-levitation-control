@@ -1,0 +1,23 @@
+# Arquivos da entrega acadêmica e anotações locais
+/Artigo_Levitacao_por_Ar.txt
+/Planejamento_Trabalho_Final.txt
+/planejamento.json
+/LEIA-ME.txt
+/envio-overleaf/
+
+# Saídas recriáveis do MATLAB e Python
+/slprj/
+*.slxc
+*.asv
+*.autosave
+__pycache__/
+*.py[cod]
+.venv/
+
+# Dados selecionados para reproduzir as figuras e consultar os resultados
+/dados/*
+!/dados/simulacoes-abertas.mat
+!/dados/simulacoes-fechadas.mat
+!/dados/metricas.csv
+!/dados/validacao-independente.json
+!/dados/analise-modelo.json
